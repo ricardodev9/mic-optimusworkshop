@@ -2,9 +2,9 @@ spring:
   application:
     name: workshop-booking
   datasource:
-    url: jdbc:postgresql://localhost:5432/mi_app
-    username: postgres
-    password: tu_password
+    url: jdbc:postgresql://localhost:5432/optimusworkshop
+    username: ${dbusername}
+    password: ${dbpassword}
   flyway:
     enabled: true
   jpa:
